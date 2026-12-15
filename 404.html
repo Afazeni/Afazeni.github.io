@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>网站已迁移</title>
+<meta name="robots" content="noindex">
+<script>
+// 保留原站页面、查询参数和锚点，始终跳往指定的主站。
+const dest=new URL('https://oxlinkchain.top/');
+if (/^\/(index|project|honors|resume|aigc)(\.html)?\/?$/.test(location.pathname)) dest.pathname=location.pathname;
+dest.search=location.search;
+dest.hash=location.hash;
+location.replace(dest.href);
+</script>
+<meta http-equiv="refresh" content="1;url=https://oxlinkchain.top/">
+<a href="https://oxlinkchain.top/">前往新网站</a></html>
